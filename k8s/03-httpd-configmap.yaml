@@ -1,0 +1,26 @@
+apiVersion: v1
+kind: ConfigMap
+metadata:
+  name: httpd-content
+data:
+  index.html: |
+    <!doctype html>
+    <html>
+      <head>
+        <meta charset="utf-8" />
+        <title>Apache httpd on Kubernetes</title>
+        <style>
+          body { font-family: system-ui, sans-serif; margin: 2rem; }
+          code { background: #f4f4f4; padding: 0 .25rem; }
+        </style>
+      </head>
+      <body>
+        <h1>It works! 🎉</h1>
+        <p>This page is served by <strong>Apache httpd</strong> running on <strong>Kubernetes (Minikube)</strong>.</p>
+        <ul>
+          <li>Image: <code>httpd:2.4</code></li>
+          <li>Content source: <code>ConfigMap/httpd-content</code></li>
+        </ul>
+      </body>
+    </html>
+
